@@ -1701,7 +1701,7 @@
       "replies": 15,
       "impressions": 16354,
       "price_at_tweet": 5.70089662,
-      "price_1h": 5.5042123,
+      "price_1h": 5.5042509,
       "price_24h": 6.16985572,
       "change_1h_pct": -3.45,
       "change_24h_pct": 8.23,
@@ -2008,7 +2008,7 @@
       "market_cap_at_tweet": 122677906.3
     },
     {
-      "tweet_id": "1990675588454232123",
+      "tweet_id": "1990675588454232509",
       "asset_id": "meta",
       "asset_name": "META",
       "founder": "metaproph3t",

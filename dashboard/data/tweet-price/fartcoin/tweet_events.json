@@ -3022,7 +3022,7 @@
       "impressions": 0,
       "price_at_tweet": 0.21973472,
       "price_1h": 0.18824696,
-      "price_24h": 0.21235856,
+      "price_24h": 0.25095856,
       "change_1h_pct": -14.33,
       "change_24h_pct": -3.36,
       "market_cap_at_tweet": 219730264.0
@@ -3261,7 +3261,7 @@
       "replies": 1,
       "impressions": 0,
       "price_at_tweet": 0.2035625,
-      "price_1h": 0.21235856,
+      "price_1h": 0.25095856,
       "price_24h": 0.23670169,
       "change_1h_pct": 4.32,
       "change_24h_pct": 16.28,
@@ -5028,7 +5028,7 @@
       "market_cap_at_tweet": 1165529083.76
     },
     {
-      "tweet_id": "1872123314845663314",
+      "tweet_id": "1872509314845663314",
       "asset_id": "fartcoin",
       "asset_name": "FARTCOIN",
       "founder": "DipWheeler",
@@ -31668,7 +31668,7 @@
       "market_cap_at_tweet": 691131274.26
     },
     {
-      "tweet_id": "1975321238819250198",
+      "tweet_id": "1975325098819250198",
       "asset_id": "fartcoin",
       "asset_name": "FARTCOIN",
       "founder": "DipWheeler",

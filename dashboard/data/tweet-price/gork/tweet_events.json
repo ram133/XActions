@@ -1900,12 +1900,12 @@
       "retweets": 112,
       "replies": 265,
       "impressions": 0,
-      "price_at_tweet": 0.0212371,
+      "price_at_tweet": 0.0250971,
       "price_1h": 0.02115483,
       "price_24h": 0.02102055,
       "change_1h_pct": -0.39,
       "change_24h_pct": -1.02,
-      "market_cap_at_tweet": 21233952.07
+      "market_cap_at_tweet": 25093952.07
     },
     {
       "tweet_id": "1925287774875173019",

@@ -1865,7 +1865,7 @@
       "price_24h": 1.82312407,
       "change_1h_pct": -9.71,
       "change_24h_pct": 14.19,
-      "market_cap_at_tweet": 1594682123.83
+      "market_cap_at_tweet": 1594682509.83
     },
     {
       "tweet_id": "1765385475890512334",
@@ -3740,7 +3740,7 @@
       "retweets": 13,
       "replies": 45,
       "impressions": 0,
-      "price_at_tweet": 3.1882123,
+      "price_at_tweet": 3.1882509,
       "price_1h": 3.08865691,
       "price_24h": 3.32687033,
       "change_1h_pct": -3.12,
@@ -4648,7 +4648,7 @@
       "market_cap_at_tweet": 2017587148.71
     },
     {
-      "tweet_id": "1839212348151640411",
+      "tweet_id": "1839250948151640411",
       "asset_id": "wif",
       "asset_name": "WIF",
       "founder": "blknoiz06",
